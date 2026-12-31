@@ -1,8 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-  <img src="assets/banner-light.webp" alt="Ronaldo Kwan. I build websites and tools that are fun to use and easy to run." width="100%">
-</picture>
-
 ## 👋 &nbsp;Hey there! I'm Ronaldo
 
 ### 🧑‍💻 &nbsp;About Me
